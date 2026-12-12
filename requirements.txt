@@ -1,4 +1,0 @@
-Flask
-gunicorn
-PyMySQL
-python-dotenv
